@@ -1,0 +1,15 @@
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\bin\Debug\net8.0\RelationshipsOneToOne.exe
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\bin\Debug\net8.0\RelationshipsOneToOne.deps.json
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\bin\Debug\net8.0\RelationshipsOneToOne.runtimeconfig.json
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\bin\Debug\net8.0\RelationshipsOneToOne.dll
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\bin\Debug\net8.0\RelationshipsOneToOne.pdb
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.AssemblyInfo.cs
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.sourcelink.json
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.dll
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\refint\RelationshipsOneToOne.dll
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.pdb
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\RelationshipsOneToOne.genruntimeconfig.cache
+C:\Users\user\Downloads\codigofinal\Relationships\RelationshipsOneToOne\obj\Debug\net8.0\ref\RelationshipsOneToOne.dll
